@@ -1,0 +1,122 @@
+order_id,customer_id,date,category,city,status,quantity,unit_price
+P0001,C041,2026-01-04,Eletrônicos,Salvador,Completed,2,59.9
+P0001,C041,2026-01-04,Eletrônicos,Salvador,Completed,2,59.9
+P0002,C009,2026-01-24,Eletrônicos,Salvador, Cancelado ,1,249.9
+P0003,C028,2026-01-02,Eletrônicos,Itatiba,Completed,2,249.9
+P0004,C039,2026-01-01,Livros,Salvador, Cancelado ,4,59.9
+P0005,C029,2026-01-19,Casa,Itatiba,Completed,4,99.9
+P0006,C018,2026-01-05,Livros,Campinas,Completed,1,149.9
+P0007,C007,2026-01-12,Casa,Recife,Completed,1,499.9
+P0008,C030,2026-01-18,Eletrônicos,Curitiba,Completed,3,499.9
+P0009,C040,2026-01-28,Casa,Recife,Completed,1,39.9
+P0010,C043,2026-01-08,Casa,Itatiba,Completed,1,149.9
+P0011,C018,2026-01-15,Casa,São Paulo,Completed,3,59.9
+P0012,C043,2026-01-09,Eletrônicos,Recife,Completed,2,59.9
+P0013,C030,2026-01-13,Casa,Salvador, Cancelado ,2,499.9
+P0014,C021,2026-01-27,Eletrônicos,São Paulo,Completed,3,149.9
+P0015,C018,2026-01-03,Livros,Recife,Completed,2,499.9
+P0016,C032,2026-01-13,Informática,São Paulo,Completed,2,59.9
+P0017,C036,2026-01-18,Casa,Salvador,Pendente,4,249.9
+P0018,C026,2026-01-12,Livros,São Paulo, Cancelado ,4,39.9
+P0019,C004,2026-01-28,Eletrônicos,São Paulo,Completed,4,249.9
+P0020,C005,2026-01-13,Informática,Recife,Completed,3,249.9
+P0021,C001,2026-02-22,Eletrônicos,Salvador, Cancelado ,3,499.9
+P0022,C022,2026-02-04,Casa,Curitiba,Completed,4,39.9
+P0023,C017,2026-02-17,Livros,Recife,Completed,3,499.9
+P0024,C033,2026-02-20,Livros,São Paulo,Completed,2,249.9
+P0025,C034,2026-02-01,Casa,Curitiba,Completed,1,99.9
+P0026,C020,2026-02-08,Eletrônicos,São Paulo,Pendente,1,39.9
+P0027,C032,2026-02-27,Eletrônicos,Recife,Completed,2,499.9
+P0028,C031,2026-02-18,Livros,Campinas, Cancelado ,4,59.9
+P0029,C035,2026-02-25,Livros,Salvador,Completed,4,499.9
+P0030,C042,2026-02-12,Informática,Recife,Completed,1,59.9
+P0031,C015,2026-02-03,Casa,Itatiba,Pendente,2,249.9
+P0032,C015,2026-02-01,Eletrônicos,Salvador,Completed,2,39.9
+P0033,C003,2026-02-28,Casa,Itatiba, Cancelado ,2,99.9
+P0034,C043,2026-02-16,Livros,Recife,Completed,4,59.9
+P0035,C031,2026-02-26,Informática,São Paulo,Completed,1,499.9
+P0036,C028,2026-02-12,Informática,Curitiba,Completed,1,499.9
+P0037,C042,2026-02-21,Eletrônicos,Itatiba,Completed,3,39.9
+P0038,C016,2026-02-07,Livros,Recife,Completed,2,149.9
+P0039,C012,2026-02-09,Informática,São Paulo,Completed,4,249.9
+P0040,C007,2026-02-02,Eletrônicos,Itatiba,Completed,2,149.9
+P0041,C032,2026-03-16,Livros,Curitiba,Completed,2,149.9
+P0042,C001,2026-03-13,Casa,Curitiba,Completed,4,499.9
+P0043,C036,2026-03-22,Informática,São Paulo,Completed,3,59.9
+P0044,C004,2026-03-19,Eletrônicos,Salvador,Completed,1,39.9
+P0045,C038,2026-03-16,Livros,Itatiba, Cancelado ,1,59.9
+P0046,C005,2026-03-20,Eletrônicos,Salvador,Completed,4,39.9
+P0047,C037,2026-03-08,Eletrônicos,Recife,Completed,4,499.9
+P0048,C038,2026-03-19,Casa,Campinas,Completed,3,59.9
+P0049,C017,2026-03-13,Livros,Salvador,Completed,4,99.9
+P0050,C005,2026-03-01,Informática,Recife,Pendente,1,39.9
+P0051,C035,2026-03-07,Casa,São Paulo,Completed,1,59.9
+P0052,C024,2026-03-10,Livros,Curitiba, Cancelado ,3,249.9
+P0053,C042,2026-03-17,Eletrônicos,Salvador, Cancelado ,3,499.9
+P0054,C007,2026-03-05,Casa,Itatiba,Completed,2,99.9
+P0055,C019,2026-03-20,Livros,Salvador,Completed,2,499.9
+P0056,C041,2026-03-28,Casa,Recife,Completed,3,39.9
+P0057,C006,2026-03-21,Informática,Campinas,Completed,1,99.9
+P0058,C009,2026-03-21,Casa,São Paulo,Completed,4,249.9
+P0059,C001,2026-03-04,Eletrônicos,Salvador,Completed,1,99.9
+P0060,C038,2026-03-18,Livros,Curitiba,Completed,1,99.9
+P0061,C024,2026-04-26,Eletrônicos,Campinas,Completed,2,499.9
+P0062,C007,2026-04-12,Informática,Recife,Completed,2,59.9
+P0063,C012,2026-04-14,Eletrônicos,São Paulo,Completed,4,499.9
+P0064,C016,2026-04-09,Livros,Salvador,Completed,4,39.9
+P0065,C031,2026-04-08,Livros,Curitiba,Completed,3,59.9
+P0066,C015,2026-04-01,Livros,Curitiba,Completed,3,39.9
+P0067,C018,2026-04-12,Informática,Salvador, Cancelado ,3,39.9
+P0068,C008,2026-04-09,Livros,Recife,Completed,1,39.9
+P0069,C039,2026-04-14,Casa,Salvador,Completed,4,249.9
+P0070,C033,2026-04-04,Informática,Recife,Completed,3,39.9
+P0071,C028,2026-04-01,Livros,Campinas,Completed,1,499.9
+P0072,C022,2026-04-20,Casa,Salvador,Completed,3,249.9
+P0073,C020,2026-04-22,Informática,Campinas,Completed,3,249.9
+P0074,C009,2026-04-07,Informática,Salvador,Completed,2,249.9
+P0075,C037,2026-04-10,Informática,Recife,Completed,3,99.9
+P0076,C014,2026-04-14,Casa,Curitiba,Completed,4,499.9
+P0077,C014,2026-04-17,Informática,Salvador,Completed,1,99.9
+P0078,C033,2026-04-22,Casa,Itatiba,Completed,3,59.9
+P0079,C013,2026-04-05,Eletrônicos,Itatiba,Completed,4,249.9
+P0080,C005,2026-04-15,Informática,Salvador,Pendente,2,499.9
+P0081,C045,2026-05-13,Informática,Curitiba,Completed,2,499.9
+P0082,C045,2026-05-01,Eletrônicos,Curitiba,Completed,2,499.9
+P0083,C034,2026-05-15,Eletrônicos,Recife,Completed,1,149.9
+P0084,C009,2026-05-26,Informática,Salvador, Cancelado ,3,149.9
+P0085,C040,2026-05-27,Informática,Recife,Completed,2,499.9
+P0086,C031,2026-05-15,Casa,São Paulo,Completed,4,499.9
+P0087,C016,2026-05-09,Informática,Itatiba,Completed,2,99.9
+P0088,C022,2026-05-11,Eletrônicos,São Paulo,Completed,2,149.9
+P0089,C045,2026-05-05,Livros,Itatiba,Completed,4,99.9
+P0090,C035,2026-05-15,Informática,Itatiba,Completed,4,149.9
+P0091,C038,2026-05-23,Eletrônicos,Recife,Completed,4,39.9
+P0092,C023,2026-05-10,Informática,Curitiba, Cancelado ,2,149.9
+P0093,C015,2026-05-09,Informática,Curitiba,Completed,4,99.9
+P0094,C043,2026-05-22,Informática,Salvador,Completed,4,59.9
+P0095,C040,2026-05-18,Eletrônicos,Curitiba,Pendente,1,39.9
+P0096,C042,2026-05-14,Livros,Curitiba,Completed,1,99.9
+P0097,C025,2026-05-11,Livros,Curitiba,Completed,3,149.9
+P0098,C018,2026-05-25,Informática,Campinas,Completed,4,39.9
+P0099,C035,2026-05-02,Casa,São Paulo,Completed,1,39.9
+P0100,C016,2026-05-07,Eletrônicos,Recife,Completed,2,59.9
+P0101,C031,2026-06-22,Eletrônicos,Recife,Completed,4,499.9
+P0102,C017,2026-06-25,Casa,São Paulo,Pendente,1,59.9
+P0103,C020,2026-06-04,Eletrônicos,Campinas,Pendente,4,149.9
+P0104,C013,2026-06-03,Livros,Itatiba,Completed,1,249.9
+P0105,C003,2026-06-12,Informática,Salvador,Completed,1,249.9
+P0106,C042,2026-06-11,Eletrônicos,Curitiba,Completed,1,149.9
+P0107,C024,2026-06-21,Informática,Salvador,Completed,4,59.9
+P0108,C034,2026-06-21,Casa,Recife, Cancelado ,4,149.9
+P0109,C028,2026-06-27,Casa,Campinas,Completed,1,99.9
+P0110,C029,2026-06-08,Informática,Recife,Pendente,4,99.9
+P0111,C002,2026-06-16,Casa,São Paulo,Completed,2,99.9
+P0112,C017,2026-06-11,Casa,Recife,Completed,1,249.9
+P0113,C013,2026-06-03,Livros,Salvador,Completed,4,249.9
+P0114,C016,2026-06-23,Informática,Salvador,Completed,4,39.9
+P0115,C006,2026-06-10,Livros,Curitiba,Completed,3,499.9
+P0116,C038,2026-06-12,Informática,Recife, Cancelado ,3,149.9
+P0117,C036,2026-06-11,Casa,Salvador,Completed,3,99.9
+P0118,C017,2026-06-08,Eletrônicos,Salvador,Completed,3,39.9
+P0119,C035,2026-06-25,Livros,São Paulo,Completed,4,99.9
+P0120,C038,2026-06-25,Casa,Itatiba,Completed,3,59.9

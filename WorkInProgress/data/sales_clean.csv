@@ -1,0 +1,121 @@
+order_id;customer_id;date;category;city;status;quantity;unit_price;revenue
+P0001;C041;2026-01-04;Eletrônicos;Salvador;concluido;2;59,9;119,8
+P0002;C009;2026-01-24;Eletrônicos;Salvador;cancelado;1;249,9;249,9
+P0003;C028;2026-01-02;Eletrônicos;Itatiba;concluido;2;249,9;499,8
+P0004;C039;2026-01-01;Livros;Salvador;cancelado;4;59,9;239,6
+P0005;C029;2026-01-19;Casa;Itatiba;concluido;4;99,9;399,6
+P0006;C018;2026-01-05;Livros;Campinas;concluido;1;149,9;149,9
+P0007;C007;2026-01-12;Casa;Recife;concluido;1;499,9;499,9
+P0008;C030;2026-01-18;Eletrônicos;Curitiba;concluido;3;499,9;1499,7
+P0009;C040;2026-01-28;Casa;Recife;concluido;1;39,9;39,9
+P0010;C043;2026-01-08;Casa;Itatiba;concluido;1;149,9;149,9
+P0011;C018;2026-01-15;Casa;São Paulo;concluido;3;59,9;179,7
+P0012;C043;2026-01-09;Eletrônicos;Recife;concluido;2;59,9;119,8
+P0013;C030;2026-01-13;Casa;Salvador;cancelado;2;499,9;999,8
+P0014;C021;2026-01-27;Eletrônicos;São Paulo;concluido;3;149,9;449,7
+P0015;C018;2026-01-03;Livros;Recife;concluido;2;499,9;999,8
+P0016;C032;2026-01-13;Informática;São Paulo;concluido;2;59,9;119,8
+P0017;C036;2026-01-18;Casa;Salvador;pendente;4;249,9;999,6
+P0018;C026;2026-01-12;Livros;São Paulo;cancelado;4;39,9;159,6
+P0019;C004;2026-01-28;Eletrônicos;São Paulo;concluido;4;249,9;999,6
+P0020;C005;2026-01-13;Informática;Recife;concluido;3;249,9;749,7
+P0021;C001;2026-02-22;Eletrônicos;Salvador;cancelado;3;499,9;1499,7
+P0022;C022;2026-02-04;Casa;Curitiba;concluido;4;39,9;159,6
+P0023;C017;2026-02-17;Livros;Recife;concluido;3;499,9;1499,7
+P0024;C033;2026-02-20;Livros;São Paulo;concluido;2;249,9;499,8
+P0025;C034;2026-02-01;Casa;Curitiba;concluido;1;99,9;99,9
+P0026;C020;2026-02-08;Eletrônicos;São Paulo;pendente;1;39,9;39,9
+P0027;C032;2026-02-27;Eletrônicos;Recife;concluido;2;499,9;999,8
+P0028;C031;2026-02-18;Livros;Campinas;cancelado;4;59,9;239,6
+P0029;C035;2026-02-25;Livros;Salvador;concluido;4;499,9;1999,6
+P0030;C042;2026-02-12;Informática;Recife;concluido;1;59,9;59,9
+P0031;C015;2026-02-03;Casa;Itatiba;pendente;2;249,9;499,8
+P0032;C015;2026-02-01;Eletrônicos;Salvador;concluido;2;39,9;79,8
+P0033;C003;2026-02-28;Casa;Itatiba;cancelado;2;99,9;199,8
+P0034;C043;2026-02-16;Livros;Recife;concluido;4;59,9;239,6
+P0035;C031;2026-02-26;Informática;São Paulo;concluido;1;499,9;499,9
+P0036;C028;2026-02-12;Informática;Curitiba;concluido;1;499,9;499,9
+P0037;C042;2026-02-21;Eletrônicos;Itatiba;concluido;3;39,9;119,7
+P0038;C016;2026-02-07;Livros;Recife;concluido;2;149,9;299,8
+P0039;C012;2026-02-09;Informática;São Paulo;concluido;4;249,9;999,6
+P0040;C007;2026-02-02;Eletrônicos;Itatiba;concluido;2;149,9;299,8
+P0041;C032;2026-03-16;Livros;Curitiba;concluido;2;149,9;299,8
+P0042;C001;2026-03-13;Casa;Curitiba;concluido;4;499,9;1999,6
+P0043;C036;2026-03-22;Informática;São Paulo;concluido;3;59,9;179,7
+P0044;C004;2026-03-19;Eletrônicos;Salvador;concluido;1;39,9;39,9
+P0045;C038;2026-03-16;Livros;Itatiba;cancelado;1;59,9;59,9
+P0046;C005;2026-03-20;Eletrônicos;Salvador;concluido;4;39,9;159,6
+P0047;C037;2026-03-08;Eletrônicos;Recife;concluido;4;499,9;1999,6
+P0048;C038;2026-03-19;Casa;Campinas;concluido;3;59,9;179,7
+P0049;C017;2026-03-13;Livros;Salvador;concluido;4;99,9;399,6
+P0050;C005;2026-03-01;Informática;Recife;pendente;1;39,9;39,9
+P0051;C035;2026-03-07;Casa;São Paulo;concluido;1;59,9;59,9
+P0052;C024;2026-03-10;Livros;Curitiba;cancelado;3;249,9;749,7
+P0053;C042;2026-03-17;Eletrônicos;Salvador;cancelado;3;499,9;1499,7
+P0054;C007;2026-03-05;Casa;Itatiba;concluido;2;99,9;199,8
+P0055;C019;2026-03-20;Livros;Salvador;concluido;2;499,9;999,8
+P0056;C041;2026-03-28;Casa;Recife;concluido;3;39,9;119,7
+P0057;C006;2026-03-21;Informática;Campinas;concluido;1;99,9;99,9
+P0058;C009;2026-03-21;Casa;São Paulo;concluido;4;249,9;999,6
+P0059;C001;2026-03-04;Eletrônicos;Salvador;concluido;1;99,9;99,9
+P0060;C038;2026-03-18;Livros;Curitiba;concluido;1;99,9;99,9
+P0061;C024;2026-04-26;Eletrônicos;Campinas;concluido;2;499,9;999,8
+P0062;C007;2026-04-12;Informática;Recife;concluido;2;59,9;119,8
+P0063;C012;2026-04-14;Eletrônicos;São Paulo;concluido;4;499,9;1999,6
+P0064;C016;2026-04-09;Livros;Salvador;concluido;4;39,9;159,6
+P0065;C031;2026-04-08;Livros;Curitiba;concluido;3;59,9;179,7
+P0066;C015;2026-04-01;Livros;Curitiba;concluido;3;39,9;119,7
+P0067;C018;2026-04-12;Informática;Salvador;cancelado;3;39,9;119,7
+P0068;C008;2026-04-09;Livros;Recife;concluido;1;39,9;39,9
+P0069;C039;2026-04-14;Casa;Salvador;concluido;4;249,9;999,6
+P0070;C033;2026-04-04;Informática;Recife;concluido;3;39,9;119,7
+P0071;C028;2026-04-01;Livros;Campinas;concluido;1;499,9;499,9
+P0072;C022;2026-04-20;Casa;Salvador;concluido;3;249,9;749,7
+P0073;C020;2026-04-22;Informática;Campinas;concluido;3;249,9;749,7
+P0074;C009;2026-04-07;Informática;Salvador;concluido;2;249,9;499,8
+P0075;C037;2026-04-10;Informática;Recife;concluido;3;99,9;299,7
+P0076;C014;2026-04-14;Casa;Curitiba;concluido;4;499,9;1999,6
+P0077;C014;2026-04-17;Informática;Salvador;concluido;1;99,9;99,9
+P0078;C033;2026-04-22;Casa;Itatiba;concluido;3;59,9;179,7
+P0079;C013;2026-04-05;Eletrônicos;Itatiba;concluido;4;249,9;999,6
+P0080;C005;2026-04-15;Informática;Salvador;pendente;2;499,9;999,8
+P0081;C045;2026-05-13;Informática;Curitiba;concluido;2;499,9;999,8
+P0082;C045;2026-05-01;Eletrônicos;Curitiba;concluido;2;499,9;999,8
+P0083;C034;2026-05-15;Eletrônicos;Recife;concluido;1;149,9;149,9
+P0084;C009;2026-05-26;Informática;Salvador;cancelado;3;149,9;449,7
+P0085;C040;2026-05-27;Informática;Recife;concluido;2;499,9;999,8
+P0086;C031;2026-05-15;Casa;São Paulo;concluido;4;499,9;1999,6
+P0087;C016;2026-05-09;Informática;Itatiba;concluido;2;99,9;199,8
+P0088;C022;2026-05-11;Eletrônicos;São Paulo;concluido;2;149,9;299,8
+P0089;C045;2026-05-05;Livros;Itatiba;concluido;4;99,9;399,6
+P0090;C035;2026-05-15;Informática;Itatiba;concluido;4;149,9;599,6
+P0091;C038;2026-05-23;Eletrônicos;Recife;concluido;4;39,9;159,6
+P0092;C023;2026-05-10;Informática;Curitiba;cancelado;2;149,9;299,8
+P0093;C015;2026-05-09;Informática;Curitiba;concluido;4;99,9;399,6
+P0094;C043;2026-05-22;Informática;Salvador;concluido;4;59,9;239,6
+P0095;C040;2026-05-18;Eletrônicos;Curitiba;pendente;1;39,9;39,9
+P0096;C042;2026-05-14;Livros;Curitiba;concluido;1;99,9;99,9
+P0097;C025;2026-05-11;Livros;Curitiba;concluido;3;149,9;449,7
+P0098;C018;2026-05-25;Informática;Campinas;concluido;4;39,9;159,6
+P0099;C035;2026-05-02;Casa;São Paulo;concluido;1;39,9;39,9
+P0100;C016;2026-05-07;Eletrônicos;Recife;concluido;2;59,9;119,8
+P0101;C031;2026-06-22;Eletrônicos;Recife;concluido;4;499,9;1999,6
+P0102;C017;2026-06-25;Casa;São Paulo;pendente;1;59,9;59,9
+P0103;C020;2026-06-04;Eletrônicos;Campinas;pendente;4;149,9;599,6
+P0104;C013;2026-06-03;Livros;Itatiba;concluido;1;249,9;249,9
+P0105;C003;2026-06-12;Informática;Salvador;concluido;1;249,9;249,9
+P0106;C042;2026-06-11;Eletrônicos;Curitiba;concluido;1;149,9;149,9
+P0107;C024;2026-06-21;Informática;Salvador;concluido;4;59,9;239,6
+P0108;C034;2026-06-21;Casa;Recife;cancelado;4;149,9;599,6
+P0109;C028;2026-06-27;Casa;Campinas;concluido;1;99,9;99,9
+P0110;C029;2026-06-08;Informática;Recife;pendente;4;99,9;399,6
+P0111;C002;2026-06-16;Casa;São Paulo;concluido;2;99,9;199,8
+P0112;C017;2026-06-11;Casa;Recife;concluido;1;249,9;249,9
+P0113;C013;2026-06-03;Livros;Salvador;concluido;4;249,9;999,6
+P0114;C016;2026-06-23;Informática;Salvador;concluido;4;39,9;159,6
+P0115;C006;2026-06-10;Livros;Curitiba;concluido;3;499,9;1499,7
+P0116;C038;2026-06-12;Informática;Recife;cancelado;3;149,9;449,7
+P0117;C036;2026-06-11;Casa;Salvador;concluido;3;99,9;299,7
+P0118;C017;2026-06-08;Eletrônicos;Salvador;concluido;3;39,9;119,7
+P0119;C035;2026-06-25;Livros;São Paulo;concluido;4;99,9;399,6
+P0120;C038;2026-06-25;Casa;Itatiba;concluido;3;59,9;179,7
